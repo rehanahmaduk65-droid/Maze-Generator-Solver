@@ -1,9 +1,4 @@
-"""
-AI Mini GUI Project: Maze Generator and Solver
-Algorithm: Randomized DFS maze generation + A* / BFS / DFS pathfinding
-Requirements: Python 3.x (Tkinter is included with most Python installations)
-Run: python maze_generator_solver.py
-"""
+
 
 import tkinter as tk
 from tkinter import ttk, messagebox
